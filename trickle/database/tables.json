@@ -1,0 +1,303 @@
+[
+  {
+    "name": "admin",
+    "fields": [
+      {
+        "name": "username",
+        "type": "text",
+        "description": "Admin username for login",
+        "options": null
+      },
+      {
+        "name": "password",
+        "type": "text",
+        "description": "Hashed password",
+        "options": null
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "description": "Full name of admin",
+        "options": null
+      },
+      {
+        "name": "role",
+        "type": "text",
+        "description": "User role (admin)",
+        "options": null
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "description": "Account status (active/blacklisted)",
+        "options": [
+          "active",
+          "blacklisted"
+        ]
+      },
+      {
+        "name": "createdAt",
+        "type": "datetime",
+        "description": "Account creation timestamp",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "doctor",
+    "fields": [
+      {
+        "name": "username",
+        "type": "text",
+        "description": "Doctor username for login",
+        "options": null
+      },
+      {
+        "name": "password",
+        "type": "text",
+        "description": "Hashed password",
+        "options": null
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "description": "Full name of doctor",
+        "options": null
+      },
+      {
+        "name": "email",
+        "type": "text",
+        "description": "Email address",
+        "options": null
+      },
+      {
+        "name": "phone",
+        "type": "text",
+        "description": "Phone number",
+        "options": null
+      },
+      {
+        "name": "specialization",
+        "type": "text",
+        "description": "Medical specialization",
+        "options": null
+      },
+      {
+        "name": "departmentId",
+        "type": "text",
+        "description": "Department reference ID",
+        "options": null
+      },
+      {
+        "name": "role",
+        "type": "text",
+        "description": "User role (doctor)",
+        "options": null
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "description": "Account status",
+        "options": [
+          "active",
+          "blacklisted"
+        ]
+      },
+      {
+        "name": "createdAt",
+        "type": "datetime",
+        "description": "Account creation timestamp",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "patient",
+    "fields": [
+      {
+        "name": "username",
+        "type": "text",
+        "description": "Patient username for login",
+        "options": null
+      },
+      {
+        "name": "password",
+        "type": "text",
+        "description": "Hashed password",
+        "options": null
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "description": "Full name of patient",
+        "options": null
+      },
+      {
+        "name": "email",
+        "type": "text",
+        "description": "Email address",
+        "options": null
+      },
+      {
+        "name": "phone",
+        "type": "text",
+        "description": "Phone number",
+        "options": null
+      },
+      {
+        "name": "dob",
+        "type": "text",
+        "description": "Date of birth",
+        "options": null
+      },
+      {
+        "name": "address",
+        "type": "text",
+        "description": "Home address",
+        "options": null
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "description": "Account status",
+        "options": [
+          "active",
+          "blacklisted"
+        ]
+      },
+      {
+        "name": "createdAt",
+        "type": "datetime",
+        "description": "Account creation timestamp",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "department",
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "description": "Department name",
+        "options": null
+      },
+      {
+        "name": "description",
+        "type": "text",
+        "description": "Department description",
+        "options": null
+      },
+      {
+        "name": "doctorsCount",
+        "type": "number",
+        "description": "Number of doctors in department",
+        "options": null
+      },
+      {
+        "name": "createdAt",
+        "type": "datetime",
+        "description": "Department creation timestamp",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "appointment",
+    "fields": [
+      {
+        "name": "patientId",
+        "type": "text",
+        "description": "Patient reference ID",
+        "options": null
+      },
+      {
+        "name": "doctorId",
+        "type": "text",
+        "description": "Doctor reference ID",
+        "options": null
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Appointment date",
+        "options": null
+      },
+      {
+        "name": "time",
+        "type": "text",
+        "description": "Appointment time",
+        "options": null
+      },
+      {
+        "name": "notes",
+        "type": "text",
+        "description": "Patient notes for appointment",
+        "options": null
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "description": "Appointment status",
+        "options": [
+          "booked",
+          "completed",
+          "cancelled"
+        ]
+      },
+      {
+        "name": "createdAt",
+        "type": "datetime",
+        "description": "Appointment creation timestamp",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "treatment",
+    "fields": [
+      {
+        "name": "appointmentId",
+        "type": "text",
+        "description": "Appointment reference ID",
+        "options": null
+      },
+      {
+        "name": "patientId",
+        "type": "text",
+        "description": "Patient reference ID",
+        "options": null
+      },
+      {
+        "name": "doctorId",
+        "type": "text",
+        "description": "Doctor reference ID",
+        "options": null
+      },
+      {
+        "name": "diagnosis",
+        "type": "rich_text",
+        "description": "Medical diagnosis",
+        "options": null
+      },
+      {
+        "name": "prescription",
+        "type": "rich_text",
+        "description": "Prescribed medication and treatment",
+        "options": null
+      },
+      {
+        "name": "notes",
+        "type": "text",
+        "description": "Additional treatment notes",
+        "options": null
+      },
+      {
+        "name": "createdAt",
+        "type": "datetime",
+        "description": "Treatment record creation timestamp",
+        "options": null
+      }
+    ]
+  }
+]
